@@ -1,0 +1,100 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <section class="mun"> <div class="one"></div><br>
+    <div class="two"></div><br>
+    <div class="three"></div><br></section>
+    <br>
+     <div class="four"></div><br>
+    <div class="five"></div><br>
+    <div class="six"></div><br>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glow Boxes</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+   
+    font-family:sans-serif;
+}
+
+.main{
+    background:#eee;
+    padding:60px;
+    display:grid;
+    grid-template-columns:repeat(3,120px);
+    gap:60px;
+    border-radius:5px;
+    box-shadow:0 0 10px #999;
+}
+
+/* Top Row */
+.box1,.box2,.box3{
+    width:85px;
+    height:85px;
+    background:red;
+}
+
+.box1{
+    box-shadow:-15px 15px 25px blue;
+}
+
+.box2{
+    box-shadow:15px 15px 25px blue;
+}
+
+.box3{
+    box-shadow:20px 20px 15px blue;
+}
+
+/* Bottom Row */
+.box4,.box5,.box6{
+    width:85px;
+    height:85px;
+    background:red;
+}
+
+.box4{
+    box-shadow:inset -15px 0 20px blue;
+}
+
+.box5{
+    box-shadow:inset 15px 0 20px blue;
+}
+
+.box6{
+    box-shadow:inset 20px 20px 20px blue;
+}
+</style>
+</head>
+
+<body>
+
+<div class="main">
+    <div class="box1"></div>
+    <div class="box2"></div>
+    <div class="box3"></div>
+
+    <div class="box4"></div>
+    <div class="box5"></div>
+    <div class="box6"></div>
+</div>
+
+</body>
+</html>
